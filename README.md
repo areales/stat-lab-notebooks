@@ -57,3 +57,10 @@ Data: Lahman 2025 from a pinned public copy, the Chadwick Register, MLB Stats AP
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/stat-report-card/stat_report_card_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/stat-report-card/stat_report_card_audit.ipynb)
 
 Data: MLB Stats API and Baseball Savant season lines (2015-2025), downloaded when the notebook runs. It rebuilds 20 of the 25 stats. The other five, and the distinctiveness marks, are the published numbers, because FanGraphs cannot be read from Colab.
+
+## MLB's Greatest Positional Defensive Gap
+
+- Notebook: [mlb-defensive-gap/mlb_defensive_gap_audit.ipynb](mlb-defensive-gap/mlb_defensive_gap_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/mlb-defensive-gap/mlb_defensive_gap_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/mlb-defensive-gap/mlb_defensive_gap_audit.ipynb)
+
+Data: Total Zone 2.0 by Sean Smith (public pages at baseballprojection.com), Lahman 2025 and Neil Paine's historical WAR file from pinned public copies, and the Chadwick Register, downloaded when the notebook runs. It takes about a minute. The error sizes for the simulation are inputs from the full run.
