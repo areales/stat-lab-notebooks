@@ -29,3 +29,10 @@ Data: Baseball Savant pitch data and MLB Stats API game feeds (2025 and 2026 reg
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/greatest-offenses/greatest_offenses_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/greatest-offenses/greatest_offenses_audit.ipynb)
 
 Data: Lahman 2025, Neil Paine's historical WAR file and MLB Stats API season lines, downloaded when the notebook runs. It takes about a minute.
+
+## Batter vs. pitcher "ownage", in R
+
+- Notebook: [bvp-ownage/bvp_ownage_r_port.ipynb](bvp-ownage/bvp_ownage_r_port.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/bvp-ownage/bvp_ownage_r_port.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/bvp-ownage/bvp_ownage_r_port.ipynb)
+
+Data: Baseball Savant plate appearances and MLB Stats API player positions (2015-2025 regular seasons), downloaded when the notebook runs. It rebuilds one test from a Python report in R and shows where the two differ. The downloads take about 10 to 20 minutes.
