@@ -22,3 +22,10 @@ Data: nflverse schedules, players and play-by-play (1999-2026), downloaded from 
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/abs-challenge-2026/abs_challenge_2026_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/abs-challenge-2026/abs_challenge_2026_audit.ipynb)
 
 Data: Baseball Savant pitch data and MLB Stats API game feeds (2025 and 2026 regular seasons), downloaded when the notebook runs. The downloads take about 35 minutes.
+
+## MLB's Greatest Single-Season Offenses
+
+- Notebook: [greatest-offenses/greatest_offenses_audit.ipynb](greatest-offenses/greatest_offenses_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/greatest-offenses/greatest_offenses_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/greatest-offenses/greatest_offenses_audit.ipynb)
+
+Data: Lahman 2025, Neil Paine's historical WAR file and MLB Stats API season lines, downloaded when the notebook runs. It takes about a minute.
