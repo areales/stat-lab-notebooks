@@ -43,3 +43,17 @@ Data: Baseball Savant plate appearances and MLB Stats API player positions (2015
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/advance-brief-2026/advance_brief_2026_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/advance-brief-2026/advance_brief_2026_audit.ipynb)
 
 Data: Baseball Savant pitch data and MLB Stats API totals, rosters and schedules (2026 regular season), downloaded when the notebook runs. It took about 8 minutes on our server.
+
+## The Ghost Audit: Does baseball's record book balance?
+
+- Notebook: [ghost-audit/ghost_audit_audit.ipynb](ghost-audit/ghost_audit_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/ghost-audit/ghost_audit_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/ghost-audit/ghost_audit_audit.ipynb)
+
+Data: Lahman 2025 from a pinned public copy, the Chadwick Register, MLB Stats API player lists and season lines, and Retrosheet daily files for 2018 and 2022, downloaded when the notebook runs.
+
+## Stat Report Card: Which metrics measure something
+
+- Notebook: [stat-report-card/stat_report_card_audit.ipynb](stat-report-card/stat_report_card_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/stat-report-card/stat_report_card_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/stat-report-card/stat_report_card_audit.ipynb)
+
+Data: MLB Stats API and Baseball Savant season lines (2015-2025), downloaded when the notebook runs. It rebuilds 20 of the 25 stats. The other five, and the distinctiveness marks, are the published numbers, because FanGraphs cannot be read from Colab.
