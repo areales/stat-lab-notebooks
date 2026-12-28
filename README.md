@@ -64,3 +64,10 @@ Data: MLB Stats API and Baseball Savant season lines (2015-2025), downloaded whe
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/mlb-defensive-gap/mlb_defensive_gap_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/mlb-defensive-gap/mlb_defensive_gap_audit.ipynb)
 
 Data: Total Zone 2.0 by Sean Smith (public pages at baseballprojection.com), Lahman 2025 and Neil Paine's historical WAR file from pinned public copies, and the Chadwick Register, downloaded when the notebook runs. It takes about a minute. The error sizes for the simulation are inputs from the full run.
+
+## How Soon Can You Trust Stuff+?
+
+- Notebook: [stuff-stabilization-2026/stuff_stabilization_2026_audit.ipynb](stuff-stabilization-2026/stuff_stabilization_2026_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/stuff-stabilization-2026/stuff_stabilization_2026_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/stuff-stabilization-2026/stuff_stabilization_2026_audit.ipynb)
+
+Data: Baseball Savant pitch data and MLB Stats API pitching logs and player details (2024 to 2026 regular seasons), downloaded when the notebook runs. It took between 20 and 50 minutes on our server, depending on the download. The pooling model is solved in Python here; the report also fits it in R with Stan.
