@@ -78,3 +78,10 @@ Data: Baseball Savant pitch data and MLB Stats API pitching logs and player deta
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/openbiomechanics-velocity-torque/openbiomechanics_velocity_torque_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/openbiomechanics-velocity-torque/openbiomechanics_velocity_torque_audit.ipynb)
 
 Data: the [OpenBiomechanics Project](https://github.com/drivelineresearch/openbiomechanics) by Driveline Baseball, high-fidelity pitching files, downloaded when the notebook runs. The data and the results adapted from it are licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): non-commercial use only, with extra limits for professional sports organizations and financial analysis firms in the project's [data license](https://github.com/drivelineresearch/openbiomechanics/blob/main/LICENSE-DATA.md).
+
+## Division Sweep, Playoff Miss
+
+- Notebook: [division-sweep-playoff-miss/division_sweep_playoff_miss_audit.ipynb](division-sweep-playoff-miss/division_sweep_playoff_miss_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/division-sweep-playoff-miss/division_sweep_playoff_miss_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/division-sweep-playoff-miss/division_sweep_playoff_miss_audit.ipynb)
+
+Data: nflverse schedules and play-by-play (1999 to 2025), FiveThirtyEight scores (1970 to 1998) and the NFL's official standings pages, downloaded when the notebook runs. It downloads about 450 MB and takes a few minutes. The 2026 standings are a stored copy from December 28, 2026, because that page changes every week.
