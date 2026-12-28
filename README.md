@@ -71,3 +71,10 @@ Data: Total Zone 2.0 by Sean Smith (public pages at baseballprojection.com), Lah
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/stuff-stabilization-2026/stuff_stabilization_2026_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/stuff-stabilization-2026/stuff_stabilization_2026_audit.ipynb)
 
 Data: Baseball Savant pitch data and MLB Stats API pitching logs and player details (2024 to 2026 regular seasons), downloaded when the notebook runs. It took between 20 and 50 minutes on our server, depending on the download. The pooling model is solved in Python here; the report also fits it in R with Stan.
+
+## OpenBiomechanics: Velocity vs. Elbow Torque
+
+- Notebook: [openbiomechanics-velocity-torque/openbiomechanics_velocity_torque_audit.ipynb](openbiomechanics-velocity-torque/openbiomechanics_velocity_torque_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/openbiomechanics-velocity-torque/openbiomechanics_velocity_torque_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/openbiomechanics-velocity-torque/openbiomechanics_velocity_torque_audit.ipynb)
+
+Data: the [OpenBiomechanics Project](https://github.com/drivelineresearch/openbiomechanics) by Driveline Baseball, high-fidelity pitching files, downloaded when the notebook runs. The data and the results adapted from it are licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): non-commercial use only, with extra limits for professional sports organizations and financial analysis firms in the project's [data license](https://github.com/drivelineresearch/openbiomechanics/blob/main/LICENSE-DATA.md).
