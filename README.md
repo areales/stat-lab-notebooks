@@ -120,3 +120,10 @@ Data: nflverse schedules, scores, closing spreads and weekly team stats (1999 to
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/pitch-clock/pitch_clock_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/pitch-clock/pitch_clock_audit.ipynb)
 
 Data: Retrosheet game logs (1910-2026) and pitch-by-pitch files, Baseball Savant pitch tempo, the Chadwick register and MLB Stats API game times, downloaded when the notebook runs. It downloads about 200 MB and takes a few minutes. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org.
+
+## Lucky in One-Run Games?
+
+- Notebook: [one-run-games/one_run_games_audit.ipynb](one-run-games/one_run_games_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/one-run-games/one_run_games_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/one-run-games/one_run_games_audit.ipynb)
+
+Data: Retrosheet game logs (1910-2026) and MLB Stats API team records, downloaded when the notebook runs. It downloads about 35 MB and takes about two minutes. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org.
