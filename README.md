@@ -113,3 +113,10 @@ Data: nflverse weekly player stats and rosters (1999 to 2026), snap counts, draf
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/home-field-playoffs/home_field_playoffs_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/home-field-playoffs/home_field_playoffs_audit.ipynb)
 
 Data: nflverse schedules, scores, closing spreads and weekly team stats (1999 to 2025), downloaded when the notebook runs. It is a small download and takes about a minute. Playoff scores and sites are compared with Wikipedia.
+
+## Did the Pitch Clock Work?
+
+- Notebook: [pitch-clock/pitch_clock_audit.ipynb](pitch-clock/pitch_clock_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/pitch-clock/pitch_clock_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/pitch-clock/pitch_clock_audit.ipynb)
+
+Data: Retrosheet game logs (1910-2026) and pitch-by-pitch files, Baseball Savant pitch tempo, the Chadwick register and MLB Stats API game times, downloaded when the notebook runs. It downloads about 200 MB and takes a few minutes. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org.
