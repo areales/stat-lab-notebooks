@@ -85,3 +85,10 @@ Data: the [OpenBiomechanics Project](https://github.com/drivelineresearch/openbi
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/division-sweep-playoff-miss/division_sweep_playoff_miss_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/division-sweep-playoff-miss/division_sweep_playoff_miss_audit.ipynb)
 
 Data: nflverse schedules and play-by-play (1999 to 2025), FiveThirtyEight scores (1970 to 1998) and the NFL's official standings pages, downloaded when the notebook runs. It downloads about 450 MB and takes a few minutes. The 2026 standings are a stored copy from December 28, 2026, because that page changes every week.
+
+## Flag Day: NFL Referee Crews
+
+- Notebook: [flag-day/flag_day_audit.ipynb](flag-day/flag_day_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/flag-day/flag_day_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/flag-day/flag_day_audit.ipynb)
+
+Data: nflverse officials, schedules and play-by-play (2016 to 2026), downloaded when the notebook runs. It downloads about 230 MB and takes a few minutes. The 2026 season is cut off at games played through December 27, 2026. The list of games left out of the forecasts is stored in the notebook.
