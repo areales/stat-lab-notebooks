@@ -99,3 +99,10 @@ Data: nflverse officials, schedules and play-by-play (2016 to 2026), downloaded 
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/third-and-long-defense/third_and_long_defense_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/third-and-long-defense/third_and_long_defense_audit.ipynb)
 
 Data: nflverse play-by-play and FTN charting (2022 to 2026) and participation files (2022 to 2025), downloaded when the notebook runs. It downloads about 120 MB and takes a few minutes. The 2026 season is cut off at games played through December 27, 2026.
+
+## The Age Cliff: Backs, Receivers and Tight Ends
+
+- Notebook: [age-cliff/age_cliff_audit.ipynb](age-cliff/age_cliff_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/age-cliff/age_cliff_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/age-cliff/age_cliff_audit.ipynb)
+
+Data: nflverse weekly player stats and rosters (1999 to 2026), snap counts, draft picks, player details and Next Gen Stats rushing, downloaded when the notebook runs. It downloads about 40 MB and takes a few minutes. The 2026 season is cut off at games played through December 27, 2026.
