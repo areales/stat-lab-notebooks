@@ -141,3 +141,10 @@ Data: Retrosheet game logs (1910-2026), downloaded when the notebook runs. It do
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/west-coast-10am/west_coast_10am_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/west-coast-10am/west_coast_10am_audit.ipynb)
 
 Data: nflverse schedules, scores and point spreads (1999 to 2026) and first-half scores from its play-by-play, downloaded when the notebook runs. It is a small download and takes about a minute. Five kickoff times that nflverse has wrong are corrected in the notebook.
+
+## Should Teams Go for Two More?
+
+- Notebook: [two-point-math/two_point_math_audit.ipynb](two-point-math/two_point_math_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/two-point-math/two_point_math_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/two-point-math/two_point_math_audit.ipynb)
+
+Data: nflverse play-by-play (1999 through Week 16 of 2026) and its player list, downloaded when the notebook runs. It takes about 45 minutes in Colab, most of it the win-chance guide. A list of 76 suspect plays, read by hand, is in the notebook.
