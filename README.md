@@ -134,3 +134,10 @@ Data: Retrosheet game logs (1910-2026) and MLB Stats API team records, downloade
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/fire-the-manager/fire_the_manager_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/fire-the-manager/fire_the_manager_audit.ipynb)
 
 Data: Retrosheet game logs (1910-2026), downloaded when the notebook runs. It downloads about 35 MB and takes about two minutes. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org. The notebook also holds a small extract of the Lahman Baseball Database, copyright 1996-2025 by SABR, via generous donation from Sean Lahman, under a Creative Commons Attribution-ShareAlike 3.0 license.
+
+## West Coast Teams at 10 a.m.
+
+- Notebook: [west-coast-10am/west_coast_10am_audit.ipynb](west-coast-10am/west_coast_10am_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/west-coast-10am/west_coast_10am_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/west-coast-10am/west_coast_10am_audit.ipynb)
+
+Data: nflverse schedules, scores and point spreads (1999 to 2026) and first-half scores from its play-by-play, downloaded when the notebook runs. It is a small download and takes about a minute. Five kickoff times that nflverse has wrong are corrected in the notebook.
