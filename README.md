@@ -155,3 +155,10 @@ Data: nflverse play-by-play (1999 through Week 16 of 2026) and its player list, 
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/wind-cold-snow/wind_cold_snow_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/wind-cold-snow/wind_cold_snow_audit.ipynb)
 
 Data: nflverse schedules and play-by-play (2001 through Week 16 of 2026) and hourly airport weather from the Iowa Environmental Mesonet, downloaded when the notebook runs. It takes about 8 minutes.
+
+## Are Close Games a Skill?
+
+- Notebook: [close-games-skill/close_games_skill_audit.ipynb](close-games-skill/close_games_skill_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/close-games-skill/close_games_skill_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/close-games-skill/close_games_skill_audit.ipynb)
+
+Data: nflverse schedules, point spreads and play-by-play (1999 through Week 16 of 2026) and ESPN team records, downloaded when the notebook runs. It downloads about 500 MB and takes a few minutes. A list of head coaches by season, from Wikipedia, is in the notebook.
