@@ -162,3 +162,10 @@ Data: nflverse schedules and play-by-play (2001 through Week 16 of 2026) and hou
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/close-games-skill/close_games_skill_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/close-games-skill/close_games_skill_audit.ipynb)
 
 Data: nflverse schedules, point spreads and play-by-play (1999 through Week 16 of 2026) and ESPN team records, downloaded when the notebook runs. It downloads about 500 MB and takes a few minutes. A list of head coaches by season, from Wikipedia, is in the notebook.
+
+## The Ghost Runner
+
+- Notebook: [ghost-runner/ghost_runner_audit.ipynb](ghost-runner/ghost_runner_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/ghost-runner/ghost_runner_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/ghost-runner/ghost_runner_audit.ipynb)
+
+Data: Retrosheet game logs (1910-2026) and play files (2015-2026), downloaded when the notebook runs. It downloads about 140 MB and takes a few minutes. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org.
