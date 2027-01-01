@@ -190,3 +190,10 @@ Data: nflverse play-by-play and schedules (1999 through Week 16 of 2026), downlo
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/fifty-throws/fifty_throws_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/fifty-throws/fifty_throws_audit.ipynb)
 
 Data: nflverse play-by-play and schedules (1999 through Week 16 of 2026), downloaded when the notebook runs. It takes several minutes. Corrections to wrongly recorded plays are in the notebook, each with its source.
+
+## Does the Run Set Up the Pass?
+
+- Notebook: [does-the-run-set-up-the-pass/does_the_run_set_up_the_pass_audit.ipynb](does-the-run-set-up-the-pass/does_the_run_set_up_the_pass_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/does-the-run-set-up-the-pass/does_the_run_set_up_the_pass_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/does-the-run-set-up-the-pass/does_the_run_set_up_the_pass_audit.ipynb)
+
+Data: nflverse play-by-play (2016 through Week 16 of 2026), Pro Football Reference season passing, and play-action charting from FTN Data via nflverse ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), downloaded when the notebook runs. It takes several minutes.
