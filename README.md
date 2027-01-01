@@ -176,3 +176,10 @@ Data: Retrosheet game logs (1910-2026) and play files (2015-2026), downloaded wh
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/ballparks-still-matter/ballparks_still_matter_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/ballparks-still-matter/ballparks_still_matter_audit.ipynb)
 
 Data: Retrosheet game logs (1912-2026) and play files (1998-2007 and 2017-2026), downloaded when the notebook runs. It downloads about 240 MB and takes several minutes. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org. Small tables from Baseball Savant and the Lahman Baseball Database (copyright 1996-2025 by SABR, via generous donation from Sean Lahman, under a Creative Commons Attribution-ShareAlike 3.0 license) are in the notebook. So are two fence outlines by Ben Dilday (GeomMLBStadiums, MIT license), which no result uses.
+
+## Coach's Challenge
+
+- Notebook: [coachs-challenge/coachs_challenge_audit.ipynb](coachs-challenge/coachs_challenge_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/coachs-challenge/coachs_challenge_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/coachs-challenge/coachs_challenge_audit.ipynb)
+
+Data: nflverse play-by-play and schedules (1999 through Week 16 of 2026), downloaded when the notebook runs. It takes a few minutes. Two small tables are in the notebook: corrections to the listed head coach, each with its sources, and the NFL's own yearly challenge totals from its 2022 Record & Fact Book.
