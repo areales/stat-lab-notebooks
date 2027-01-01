@@ -169,3 +169,10 @@ Data: nflverse schedules, point spreads and play-by-play (1999 through Week 16 o
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/ghost-runner/ghost_runner_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/ghost-runner/ghost_runner_audit.ipynb)
 
 Data: Retrosheet game logs (1910-2026) and play files (2015-2026), downloaded when the notebook runs. It downloads about 140 MB and takes a few minutes. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org.
+
+## Which Ballparks Still Matter?
+
+- Notebook: [ballparks-still-matter/ballparks_still_matter_audit.ipynb](ballparks-still-matter/ballparks_still_matter_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/ballparks-still-matter/ballparks_still_matter_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/ballparks-still-matter/ballparks_still_matter_audit.ipynb)
+
+Data: Retrosheet game logs (1912-2026) and play files (1998-2007 and 2017-2026), downloaded when the notebook runs. It downloads about 240 MB and takes several minutes. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org. Small tables from Baseball Savant and the Lahman Baseball Database (copyright 1996-2025 by SABR, via generous donation from Sean Lahman, under a Creative Commons Attribution-ShareAlike 3.0 license) are in the notebook. So are two fence outlines by Ben Dilday (GeomMLBStadiums, MIT license), which no result uses.
