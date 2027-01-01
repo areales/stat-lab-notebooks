@@ -183,3 +183,10 @@ Data: Retrosheet game logs (1912-2026) and play files (1998-2007 and 2017-2026),
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/coachs-challenge/coachs_challenge_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/coachs-challenge/coachs_challenge_audit.ipynb)
 
 Data: nflverse play-by-play and schedules (1999 through Week 16 of 2026), downloaded when the notebook runs. It takes a few minutes. Two small tables are in the notebook: corrections to the listed head coach, each with its sources, and the NFL's own yearly challenge totals from its 2022 Record & Fact Book.
+
+## Is 50 Throws a Losing Sign?
+
+- Notebook: [fifty-throws/fifty_throws_audit.ipynb](fifty-throws/fifty_throws_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/fifty-throws/fifty_throws_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/fifty-throws/fifty_throws_audit.ipynb)
+
+Data: nflverse play-by-play and schedules (1999 through Week 16 of 2026), downloaded when the notebook runs. It takes several minutes. Corrections to wrongly recorded plays are in the notebook, each with its source.
