@@ -163,6 +163,13 @@ Data: nflverse schedules and play-by-play (2001 through Week 16 of 2026) and hou
 
 Data: nflverse schedules, point spreads and play-by-play (1999 through Week 16 of 2026) and ESPN team records, downloaded when the notebook runs. It downloads about 500 MB and takes a few minutes. A list of head coaches by season, from Wikipedia, is in the notebook.
 
+## The Day Game Hangover
+
+- Notebook: [day-game-hangover/day_game_hangover_audit.ipynb](day-game-hangover/day_game_hangover_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/day-game-hangover/day_game_hangover_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/day-game-hangover/day_game_hangover_audit.ipynb)
+
+Data: Retrosheet game logs (1950-2026) and yearly game files (2006-2026), and day/night labels from MLB's schedule (2006, 2012, 2019 and 2026), downloaded when the notebook runs. It takes several minutes. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org.
+
 ## The Ghost Runner
 
 - Notebook: [ghost-runner/ghost_runner_audit.ipynb](ghost-runner/ghost_runner_audit.ipynb)
