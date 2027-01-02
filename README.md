@@ -204,3 +204,10 @@ Data: nflverse play-by-play and schedules (1999 through Week 16 of 2026), downlo
 - Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/does-the-run-set-up-the-pass/does_the_run_set_up_the_pass_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/does-the-run-set-up-the-pass/does_the_run_set_up_the_pass_audit.ipynb)
 
 Data: nflverse play-by-play (2016 through Week 16 of 2026), Pro Football Reference season passing, and play-action charting from FTN Data via nflverse ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), downloaded when the notebook runs. It takes several minutes.
+
+## Do Yards Matter If You Lose the Turnover Battle?
+
+- Notebook: [yards-vs-turnovers/yards_vs_turnovers_audit.ipynb](yards-vs-turnovers/yards_vs_turnovers_audit.ipynb)
+- Open in Google Colab: [colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/yards-vs-turnovers/yards_vs_turnovers_audit.ipynb](https://colab.research.google.com/github/areales/stat-lab-notebooks/blob/main/yards-vs-turnovers/yards_vs_turnovers_audit.ipynb)
+
+Data: nflverse play-by-play and schedules (1999 through Week 16 of 2026), downloaded when the notebook runs. It takes a few minutes. Two small tables are in the notebook: corrections to the play-by-play, each with its source, and the official box score totals that differ from the plays.
